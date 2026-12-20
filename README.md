@@ -9,7 +9,7 @@ Portfolio statis satu halaman (HTML/CSS/JS murni, tanpa build tool) bertema **Da
 - **Hero** — logo script `"C"` (path SVG dari Great Vibes OFL 1.1) + typing effect
 - **About** — profil singkat bilingual bergaya terminal
 - **Skills** — stack yang sudah terdeteksi vs starter stack AI/ML berlabel `learning`
-- **Projects** — 3 repo asli di GitHub (`crystal-of-atlan`, `UAS-PROWEB-2025`, `PROJEK-ALPRO-KEL-12-2025`)
+- **Projects** — 5 repo asli di GitHub (`crystal-of-atlan`, `UAS-PROWEB-2025`, `PROJEK-ALPRO-KEL-12-2025`, `trend-tiktok-lyrics`, `Live-Tols-Merge-Comant-Monitor`)
 - **Learning Roadmap** — checklist jujur yang belum dicentang
 - **Contact** — placeholder `TODO`
 
