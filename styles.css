@@ -557,6 +557,10 @@ code,
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
+  .grid-projects {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .hero {
     padding: 5rem 0 5.5rem;
   }
