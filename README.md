@@ -1,6 +1,6 @@
 # Chaerlyn05.github.io
 
-Portfolio statis satu halaman (HTML/CSS/JS murni, tanpa build tool) bertema **Dark Terminal Minimalis** untuk mendokumentasikan perjalanan belajar AI Engineering (`learning in public`).
+Portfolio statis satu halaman (HTML/CSS/JS murni, tanpa build tool) bertema **Blood Moon × Manhwa / Donghua** untuk mendokumentasikan perjalanan belajar AI Engineering (`learning in public`).
 
 ## Live Site
 - https://chaerlyn05.github.io
