@@ -57,3 +57,16 @@ if (typingEl && !prefersReducedMotion) {
 
   setTimeout(tick, 2000);
 }
+
+// Thin Blood Moon scroll progress bar
+const progressBar = document.getElementById('scroll-progress');
+if (progressBar) {
+  const updateProgress = () => {
+    const doc = document.documentElement;
+    const max = doc.scrollHeight - doc.clientHeight;
+    const pct = max > 0 ? (doc.scrollTop / max) * 100 : 0;
+    progressBar.style.width = `${Math.min(Math.max(pct, 0), 100)}%`;
+  };
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  updateProgress();
+}

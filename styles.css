@@ -195,12 +195,24 @@ code,
   isolation: isolate;
 }
 
+.scroll-progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 2.5px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--wine), var(--crimson), var(--gold), var(--blood-bright));
+  box-shadow: 0 0 8px rgba(255, 42, 85, 0.7);
+  z-index: 40;
+  transition: width 0.08s linear;
+}
+
 .hero-bg {
   position: absolute;
   inset: 0;
   z-index: -3;
-  background: url("assets/blood-moon-bg.jpg") center 28% / cover no-repeat;
-  filter: contrast(1.06) brightness(0.84);
+  background: url("assets/blood-moon-bg.jpg") center 24% / cover no-repeat;
+  filter: contrast(1.1) brightness(0.98);
 }
 
 .hero-vignette {
@@ -208,8 +220,8 @@ code,
   inset: 0;
   z-index: -2;
   background:
-    linear-gradient(180deg, rgba(10, 6, 8, 0.72) 0%, rgba(10, 6, 8, 0.28) 38%, rgba(10, 6, 8, 0.62) 78%, var(--bg) 100%),
-    radial-gradient(circle at 50% 42%, rgba(10, 6, 8, 0.36) 0%, rgba(10, 6, 8, 0.78) 72%);
+    linear-gradient(180deg, rgba(10, 6, 8, 0.56) 0%, rgba(10, 6, 8, 0.14) 38%, rgba(10, 6, 8, 0.50) 78%, var(--bg) 100%),
+    radial-gradient(circle at 50% 42%, rgba(10, 6, 8, 0.18) 0%, rgba(10, 6, 8, 0.68) 76%);
 }
 
 /* Subtle ornate donghua frame inside hero */
@@ -609,6 +621,28 @@ code,
   transform: translateY(-2px);
 }
 
+.project-thumb {
+  display: block;
+  margin: -0.25rem -0.25rem 0.95rem;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  aspect-ratio: 16 / 9;
+}
+
+.project-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.28s ease;
+}
+
+.project-card:hover .project-thumb img {
+  transform: scale(1.03);
+}
+
 .project-head {
   display: flex;
   align-items: flex-start;
@@ -713,22 +747,30 @@ code,
 .site-footer {
   position: relative;
   margin-top: 2.5rem;
-  background: linear-gradient(180deg, var(--bg), #1a050a 55%, #2d0710 100%);
-  border-top: 1px solid var(--border);
-  padding: 2rem 0;
+  background: var(--bg);
   text-align: center;
   color: var(--muted);
   font-size: 0.88rem;
+  padding: 0;
+  overflow: hidden;
 }
 
-.site-footer::before {
-  content: "";
-  position: absolute;
-  top: -1px;
-  left: 0;
-  right: 0;
-  height: 1.5px;
-  background: var(--line-grad);
+.footer-wave {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 70px;
+  object-fit: cover;
+}
+
+.footer-inner {
+  padding: 0.9rem 0 1.4rem;
+  background: linear-gradient(90deg, #1a050a, #6b0f1a 28%, #b31232 50%, #6b0f1a 72%, #1a050a);
+}
+
+.footer-inner p {
+  margin: 0;
+  color: #f2dce0;
 }
 
 @media (min-width: 720px) {
