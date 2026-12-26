@@ -802,6 +802,12 @@ code,
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .grid-projects .project-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    width: calc(50% - 0.625rem);
+    margin-inline: auto;
+  }
+
   .hero {
     padding: 5.75rem 0 6.25rem;
   }
